@@ -28,6 +28,7 @@
 - Iterative Proportional Fitting
   - [IPF Binary Eliminant](https://github.com/shankarsivarajan/ipf-binary-eliminant)
   - [IPF 3×3×3 polynomial](https://github.com/shankarsivarajan/ipf-3x3x3-polynomial)
+  - [IPF 3×3×3 critical points](https://github.com/shankarsivarajan/ipf-3x3x3-critical-points)
   - [Sinkhorn Eliminant](https://github.com/shankarsivarajan/sinkhorn-eliminant)
 - [Baxter's Curve Torsion](https://github.com/shankarsivarajan/baxter-curve-torsion)
 - [Resurgent Series](https://github.com/shankarsivarajan/resurgent-series)
