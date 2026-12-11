@@ -11,7 +11,7 @@
   - [USC-HairSalon hairstyles](https://github.com/shankarsivarajan/blender_import_HairSalon)
   - [OpenSceneGraph meshes](https://github.com/shankarsivarajan/blender_import_OpenSceneGraph)
   - [RigNet rigs](https://github.com/shankarsivarajan/bRigNet_load_skeleton)
-    - [XNALara models](https://github.com/shankarsivarajan/XNALaraMesh)
+  - [XNALara models](https://github.com/shankarsivarajan/XNALaraMesh)
 
 - [CubeSurfer IsoSurface mesher](https://github.com/shankarsivarajan/CubeSurfer)
 
@@ -42,7 +42,7 @@
 
 - Latin
   - [Latin Artano](https://github.com/shankarsivarajan/LatinArtano)
-    - [Unowan CCI + Unowan Pixel](https://github.com/shankarsivarajan/UnowanCCI)
+  - [Unowan CCI + Unowan Pixel](https://github.com/shankarsivarajan/UnowanCCI)
 - Cyrillic
   - [Eliasovich](https://github.com/shankarsivarajan/Eliasovich)
   - [osifont](https://github.com/shankarsivarajan/osifont)
@@ -53,17 +53,17 @@
   - [Tengwar Nenya](https://github.com/shankarsivarajan/TengwarNenya)
   - [Tengwar Pixel](https://github.com/shankarsivarajan/TengwarPixel)
   - [Tengwar Rácina](https://github.com/shankarsivarajan/TengwarRacina)
-    - [Tengwar Comixánessë](https://github.com/shankarsivarajan/TengwarComixanesse) 
+  - [Tengwar Comixánessë](https://github.com/shankarsivarajan/TengwarComixanesse) 
   - [Tengwar Gondolin](https://github.com/shankarsivarajan/TengwarGondolin)
-    - [Swastix](https://github.com/shankarsivarajan/swastix)
-    - Swastix Block
-    - Swastix Segment
-    - Swastix Tube
+- [Swastix](https://github.com/shankarsivarajan/swastix)
+  - Swastix Block
+  - Swastix Segment
+  - Swastix Tube
 - Ithkuil
   - [Ithkuil Basic](https://github.com/shankarsivarajan/IthkuilBasic)
-    - [Ithkuil Flow](https://github.com/shankarsivarajan/IthkuilFlow)
+  - [Ithkuil Flow](https://github.com/shankarsivarajan/IthkuilFlow)
   - [Ithkuil Curse](https://github.com/shankarsivarajan/IthkuilCurse)
-    - [Ithkuil Pixel](https://github.com/shankarsivarajan/IthkuilPixel)
+  - [Ithkuil Pixel](https://github.com/shankarsivarajan/IthkuilPixel)
 - Zbalermorna
   - [Zbalermorna Pixel](https://github.com/shankarsivarajan/ZbalermornaPixel)
 - Devanagari
