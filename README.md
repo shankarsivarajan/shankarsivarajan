@@ -27,12 +27,12 @@
 
 - Algebraic Statistics & Likelihood Geometry
   - [IPF Binary Eliminant](https://github.com/shankarsivarajan/ipf-binary-eliminant)
-  - [IPF 3×3×3 polynomial](https://github.com/shankarsivarajan/ipf-3x3x3-polynomial)
-  - [IPF 3×3×3 critical points](https://github.com/shankarsivarajan/ipf-3x3x3-critical-points)
+  - [IPF 3×3×3 Polynomial](https://github.com/shankarsivarajan/ipf-3x3x3-polynomial)
+  - [IPF 3×3×3 Critical Points](https://github.com/shankarsivarajan/ipf-3x3x3-critical-points)
   - [Sinkhorn Eliminant](https://github.com/shankarsivarajan/sinkhorn-eliminant)
-  - [No Three Way Interaction - ML degree](https://github.com/shankarsivarajan/ntwi-ml-degree/)
-  - [Series-Parallel Graphs - ML degree](https://github.com/shankarsivarajan/series-parallel-ml-degree/)
-  - [Discrete Graphical Models - ML degree](https://github.com/shankarsivarajan/discrete-graphical-ml-degree/)
+  - [No-Three-Way Interaction - ML Degree](https://github.com/shankarsivarajan/ntwi-ml-degree/)
+  - [Series-Parallel Graphs - ML Degree](https://github.com/shankarsivarajan/series-parallel-ml-degree/)
+  - [Discrete Graphical Models - ML Degree](https://github.com/shankarsivarajan/discrete-graphical-ml-degree/)
 - [Baxter's Curve Torsion](https://github.com/shankarsivarajan/baxter-curve-torsion)
 - [Resurgent Series](https://github.com/shankarsivarajan/resurgent-series)
 
